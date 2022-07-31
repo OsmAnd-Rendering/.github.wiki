@@ -1,11 +1,9 @@
 ## Descargas, Instalaciones e Instrucciones.
 <br>
 <details>
-<summary><strong>Hiking</strong></summary>
+<summary><strong>Para el senderismo</strong></summary>
 
-* [🇫🇷 Randonnée](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
-* [🇬🇧 Hiking](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
-* [🇪🇸 Senderismo](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Senderismo.osf)
+* Descargar [este enlace](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Senderismo.osf)
 <table>
 <thead>
   <tr>
@@ -24,9 +22,9 @@
 </details>
 
 <details>
-<summary><strong>Cycling</strong></summary>
+<summary><strong>Para la bici</strong></summary>
 
-* 🇫🇷 🇬🇧 🇪🇸 [CycloRoute](https://github.com/OsmAnd-Rendering/Cycling/raw/main/CycloRoute.osf)
+* Descargar [este enlace](https://github.com/OsmAnd-Rendering/Cycling/raw/main/CycloRoute.osf)
 
 <table>
 <thead>
@@ -44,18 +42,18 @@
     <td colspan="2">Si quieres usarlo para cicloturismo:</td>
   </tr>
   <tr>
-    <td colspan="2"><ul><li>Ir a la configuración del mapa<ul> <li>Presionar "Detalles" <ul><li>Habilitar PDI para cicloturismo</li></ul></li> </ul></li></ul><br><em>La pantalla n solo mostrará puntos de interés útiles para cicloturismo además de los de ciclismo.</em></td>
+    <td colspan="2"><ul><li>Ir a la configuración del mapa<ul> <li>Presionar "Detalles" <ul><li>Habilitar PDI para cicloturismo</li></ul></li> </ul></li></ul><br><em>La pantalla mostrará los puntos de interés útiles para cicloturismo además de los de ciclismo.</em></td>
   </tr>
 </tbody>
 </table>
 </details>
 
-<details><summary><strong>Motorcycles</strong></summary><blockquote>
+<details><summary><strong>Para la moto</strong></summary><blockquote>
 
 <details><summary> Enduro </summary><blockquote>
 <details><summary> Perfil </summary><blockquote>
 
-* [Perfil](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/profils.osf)
+* Descargar [este enlace](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/profils.osf)
 
 <table>
 <thead>
@@ -74,7 +72,7 @@
 </blockquote></details>
 <details><summary> Estilo </summary><blockquote>
 
-* [estilo](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/style.osf)
+* Descargar [este enlace](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/style.osf)
 
 <table>
 <thead>
@@ -93,7 +91,7 @@
 </blockquote></details>
 <details><summary> Enrutamiento </summary><blockquote>
 
-* [Enrutamiento](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/routages.osf)
+* Descargar [este enlace](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/routages.osf)
 
 <table>
 <thead>
