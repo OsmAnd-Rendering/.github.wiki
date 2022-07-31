@@ -3,9 +3,7 @@
 <details>
 <summary><strong>Hiking</strong></summary>
 
-* [🇫🇷 Randonnée](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
-* [🇬🇧 Hiking](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
-* [🇪🇸 Senderismo](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Senderismo.osf)
+* Download [this file](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
 <table>
 <thead>
   <tr>
@@ -26,7 +24,7 @@
 <details>
 <summary><strong>Cycling</strong></summary>
 
-*  🇫🇷 🇬🇧 🇪🇸 [CycloRoute](https://github.com/OsmAnd-Rendering/Cycling/raw/main/CycloRoute.osf)
+*  Download [this file](https://github.com/OsmAnd-Rendering/Cycling/raw/main/CycloRoute.osf)
 
 <table>
 <thead>
@@ -55,7 +53,7 @@
 <details><summary> Enduro </summary><blockquote>
 <details><summary> Profile </summary><blockquote>
 
-* [Profile](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/profils.osf)
+* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/profils.osf)
 
 <table>
 <thead>
@@ -74,7 +72,7 @@
 </blockquote></details>
 <details><summary> Style </summary><blockquote>
 
-* [style](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/style.osf)
+* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/style.osf)
 
 <table>
 <thead>
@@ -93,7 +91,7 @@
 </blockquote></details>
 <details><summary> Routing </summary><blockquote>
 
-* [Routing](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/routages.osf)
+* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/routages.osf)
 
 <table>
 <thead>
