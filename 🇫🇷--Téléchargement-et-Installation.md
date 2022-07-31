@@ -3,8 +3,8 @@
 <details>
 <summary><strong>Hiking</strong></summary>
 
-* [🇫🇷Randonnée]()
-* [🇬🇧 Hiking]()
+* [🇫🇷Randonnée](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
+* [🇬🇧 Hiking](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
 * [🇪🇸 Senderismo]()
 <table>
 <thead>
