@@ -26,7 +26,7 @@
 <details>
 <summary><strong>Cycling</strong></summary>
 
-*  🇫🇷 🇬🇧 🇪🇸 [CycloRoute](https://github.com/OsmAnd-Rendering/Cycling/blob/main/CycloRoute.osf)
+*  🇫🇷 🇬🇧 🇪🇸 [CycloRoute](https://github.com/OsmAnd-Rendering/Cycling/raw/main/CycloRoute.osf)
 
 <table>
 <thead>
