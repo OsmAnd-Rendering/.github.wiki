@@ -1,4 +1,4 @@
-## Download
+## Downloads, Installations and Instructions.
 <br>
 <details>
 <summary><strong>Hiking</strong></summary>
@@ -114,7 +114,7 @@
 </blockquote></details>
 </blockquote></details>
 <br><br>
-
+<!--
 ## Install
 
 <table>
