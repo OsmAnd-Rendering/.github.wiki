@@ -2,7 +2,7 @@
 
 ### Installation instructions for all Profiles and renderings.
 #### 🇬🇧 English
-- [Download and Install](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Download-and-Install)<br>
+- [Download and Install](https://github.com/OsmAnd-Rendering/.github/wiki/%F0%9F%87%AC%F0%9F%87%A7--Download-and-Install)<br>
 
 #### 🇫🇷 Français
 - [Téléchargement et Installation](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AB%F0%9F%87%B7-Français-Téléchargement-et-Installation)<br>
