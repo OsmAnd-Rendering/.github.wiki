@@ -48,69 +48,31 @@
 </table>
 </details>
 
-<details><summary><strong>For Motorcycle</strong></summary><blockquote>
+<details><summary><strong>For Motorcycle</strong></summary>
 
-<details><summary> Enduro </summary><blockquote>
-<details><summary> Profile </summary><blockquote>
 
-* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/profils.osf)
+* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/first_install.osf)
 
-<table>
-<thead>
-  <tr>
-    <th>First installation :</th>
-    <th>Update of the rendering :</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><ul><li>Download the file <br><li>Open with OsmAnd<br><li> Check all the boxes to import the Profile + render<br><li> Done !<br><br>Your new profile with the rendering is preset.<br></td>
-    <td><ul><li>Download the file <br><li>Open with OsmAnd<br><li>Check only the "<strong>resources</strong>" box to import only the render<br><li>Done !<br><br>Your new render has replaced the old one<br></td>
-  </tr>
-</tbody>
-</table>
-</blockquote></details>
-<details><summary> Style </summary><blockquote>
-
-* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/style.osf)
+> This file contains:
+> * 3 profiles (Enduro, Big trail, Small trail)
+> * 1 style
+> * 3 routings (Enduro, Big trail, Small trail)
 
 <table>
 <thead>
   <tr>
     <th>First installation :</th>
-    <th>Update of the rendering :</th>
+    <th>Update of the rendering/Routing :</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td><ul><li>Download the file <br><li>Open with OsmAnd<br><li> Check all the boxes to import the Profile + render<br><li> Done !<br><br>Your new profile with the rendering is preset.<br></td>
-    <td><ul><li>Download the file <br><li>Open with OsmAnd<br><li>Check only the "<strong>resources</strong>" box to import only the render<br><li>Done !<br><br>Your new render has replaced the old one<br></td>
+    <td><ul><li>Download the file <br><li>Open with OsmAnd<br><li> Check all boxes to import all files<br><li> Done !<br><br>Your new profiles with rendering are predefined<br></td>
+    <td><ul><li>Download the file <br><li>Open with OsmAnd<br><li>Check only the "<strong>resources</strong>" boxes to import only the rendering and the routing files<br><li>Done !<br><br>Your new renders and routes have replaced the old files<br></td>
   </tr>
 </tbody>
 </table>
-</blockquote></details>
-<details><summary> Routing </summary><blockquote>
-
-* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/routages.osf)
-
-<table>
-<thead>
-  <tr>
-    <th>First installation :</th>
-    <th>Update of the rendering :</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td><ul><li>Download the file <br><li>Open with OsmAnd<br><li> Check all the boxes to import the Profile + render<br><li> Done !<br><br>Your new profile with the rendering is preset.<br></td>
-    <td><ul><li>Download the file <br><li>Open with OsmAnd<br><li>Check only the "<strong>resources</strong>" box to import only the render<br><li>Done !<br><br>Your new render has replaced the old one<br></td>
-  </tr>
-</tbody>
-</table>
-</blockquote></details>
-</blockquote></details>
-</blockquote></details>
-</blockquote></details>
+</details>
 <br><br>
 <!--
 ## Install
