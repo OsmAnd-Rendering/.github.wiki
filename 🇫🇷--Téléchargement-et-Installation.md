@@ -49,7 +49,34 @@
 </table>
 </details>
 
-<details><summary><strong>Motorcycle</strong></summary><blockquote>
+<details><summary><strong>Pour la Moto</strong></summary>
+
+
+* Téléchargez [ce fichier](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/installation.osf)
+
+> Ce fichier contient :
+> * 3 profils (Enduro, Grand trail, Petit trail)
+> * 1 rendu
+> * 3 routages (Enduro, Grand trail, Petit trail)
+
+<table>
+<thead>
+   <tr>
+     <th>Première installation :</th>
+     <th>Mise à jour du rendu/Routage :</th>
+   </tr>
+</thead>
+<tbody>
+   <tr>
+     <td><ul><li>Télécharger le fichier <br><li>Ouvrir avec OsmAnd<br><li> Cocher toutes les cases pour importer tous les fichiers<br><li> Terminé !<br><br>Votre nouveau les profils avec rendu sont prédéfinis<br></td>
+     <td><ul><li>Télécharger le fichier <br><li>Ouvrir avec OsmAnd<br><li>Cocher uniquement les cases "<strong>ressources</strong>" pour n'importer que les fichiers de rendu et de routage <br><li>Fait !<br><br>Vos nouveaux rendus et itinéraires ont remplacé les anciens fichiers<br></td>
+   </tr>
+</tbody>
+</table>
+</détails>
+<br><br>
+
+
 
 <details><summary> Enduro </summary><blockquote>
 <details><summary> Profil </summary><blockquote>
@@ -90,6 +117,7 @@
 </tbody>
 </table>
 </blockquote></details>
+
 <details><summary> Routage </summary><blockquote>
 
 * Télécharger [ce fichier](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/routages.osf)
@@ -111,7 +139,7 @@
 </blockquote></details>
 </blockquote></details>
 </blockquote></details>
-</blockquote></details>
+</details>
 <br><br>
 <!--
 ## Installer
