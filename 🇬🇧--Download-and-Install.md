@@ -3,7 +3,7 @@
 <details>
 <summary><strong>For Hiking</strong></summary>
 
-* Download [this file](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
+* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/installation.osf)
 <table>
 <thead>
   <tr>
