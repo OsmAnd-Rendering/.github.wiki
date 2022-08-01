@@ -1,7 +1,7 @@
 ## Downloads, Installations and Instructions.
 <br>
 <details>
-<summary><strong>Hiking</strong></summary>
+<summary><strong>For Hiking</strong></summary>
 
 * Download [this file](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
 <table>
@@ -22,7 +22,7 @@
 </details>
 
 <details>
-<summary><strong>Cycling</strong></summary>
+<summary><strong>For Cycling</strong></summary>
 
 *  Download [this file](https://github.com/OsmAnd-Rendering/Cycling/raw/main/CycloRoute.osf)
 
@@ -48,7 +48,7 @@
 </table>
 </details>
 
-<details><summary><strong>Motorcycle</strong></summary><blockquote>
+<details><summary><strong>For Motorcycle</strong></summary><blockquote>
 
 <details><summary> Enduro </summary><blockquote>
 <details><summary> Profile </summary><blockquote>
