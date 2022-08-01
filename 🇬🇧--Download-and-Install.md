@@ -3,7 +3,7 @@
 <details>
 <summary><strong>For Hiking</strong></summary>
 
-* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/installation.osf)
+* Download [this file](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
 <table>
 <thead>
   <tr>
@@ -51,7 +51,7 @@
 <details><summary><strong>For Motorcycle</strong></summary>
 
 
-* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/first_install.osf)
+* Download [this file](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/installation.osf)
 
 > This file contains:
 > * 3 profiles (Enduro, Big trail, Small trail)
