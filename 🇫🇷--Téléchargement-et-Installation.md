@@ -2,6 +2,7 @@
 <br>
 <details>
 <summary><strong>Pour la randonnée</strong></summary>
+<br>
 
 * Télécharger [ce fichier](https://github.com/OsmAnd-Rendering/Hiking/raw/main/Hiking.osf)
 
@@ -24,6 +25,7 @@
 
 <details>
 <summary><strong>Pour le vélo</strong></summary>
+<br>
 
 * Télécharger [ce fichier](https://github.com/OsmAnd-Rendering/Cycling/raw/main/CycloRoute.osf)
 
