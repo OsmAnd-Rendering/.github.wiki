@@ -50,11 +50,11 @@
 </details>
 
 <details><summary><strong>Pour la Moto</strong></summary>
-
+<br>
 
 * Télécharger [ce fichier](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/installation.osf)
 
-> Ce fichier contient :
+Ce fichier contient :
 > * 3 profils (Enduro, Grand trail, Petit trail)
 > * 1 rendu
 > * 3 routages (Enduro, Grand trail, Petit trail)
