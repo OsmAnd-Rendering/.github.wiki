@@ -54,7 +54,7 @@
 <details><summary><strong>Pour la Moto</strong></summary>
 <br>
 
-* Télécharger [ce fichier](https://github.com/OsmAnd-Rendering/Motorcycle/raw/configuration/installation.osf)
+* Télécharger [ce fichier](https://github.com/OsmAnd-Rendering/Motorcycle/blob/main/installation.osf)
 
 Ce fichier contient :
 > * 3 profils (Enduro, Grand trail, Petit trail)
